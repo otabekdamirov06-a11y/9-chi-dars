@@ -1,0 +1,23 @@
+.zavod {
+  color: #80c243;
+  text-align: center;
+}
+th {
+  background-color: greenyellow;
+  color: white;
+  padding: 15px;
+  border-radius: 15px 15px 0px 0px;
+  border-bottom: 5px solid green;
+}
+td {
+  background-color: rgb(166, 198, 166);
+  text-align: center;
+  padding: 10px;
+  border: 2px solid rgb(84, 125, 84);
+  border-radius: 5px;
+  color: white;
+}
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
